@@ -1,0 +1,175 @@
+
+# =============================================================================
+#  SECRETS & API KEYS — never commit these
+# =============================================================================
+local.properties
+*.env
+.env.*
+secrets.properties
+keystore.properties
+google-services.json
+GoogleService-Info.plist
+
+
+# =============================================================================
+#  ANDROID KEYSTORE FILES — signing keys must stay off VCS
+# =============================================================================
+*.keystore
+*.jks
+*.p12
+*.pfx
+
+
+# =============================================================================
+#  GRADLE BUILD OUTPUTS
+# =============================================================================
+build/
+**/build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# Generated APK / AAB artefacts
+*.apk
+*.aab
+*.ap_
+
+# Test result reports
+**/test-results/
+**/test-report/
+**/lint-results*
+**/lint-baseline.xml
+
+
+# =============================================================================
+#  ANDROID STUDIO / IntelliJ IDEA
+# =============================================================================
+*.iml
+.idea/
+!.idea/codeStyles/
+!.idea/codeStyleSettings.xml
+
+# Do NOT ignore these — they hold shared formatting/inspection settings
+# !.idea/codeStyles/
+# !.idea/inspectionProfiles/
+
+
+# =============================================================================
+#  GENERATED SOURCE FILES
+# =============================================================================
+
+# Hilt / Dagger generated code
+**/generated/
+**/kapt/
+**/kaptGenerateStubs/
+
+# Room schema exports (keep if you want migration history in VCS; ignore if not)
+# app/schemas/
+
+# Navigation safe-args generated
+**/navigation/
+
+
+# =============================================================================
+#  NATIVE / NDK BUILD
+# =============================================================================
+.externalNativeBuild/
+.cxx/
+*.so
+obj/
+libs/*.so
+
+
+# =============================================================================
+#  OPERATING SYSTEM FILES
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+
+# =============================================================================
+#  EDITOR & TOOL SPECIFIC
+# =============================================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Vim / Emacs swaps
+*.swp
+*.swo
+*~
+\#*\#
+
+# JetBrains Rider
+.idea/
+*.rider.json
+
+
+# =============================================================================
+#  PROFILING & CAPTURES
+# =============================================================================
+captures/
+*.hprof
+*.trace
+
+
+# =============================================================================
+#  LOGS & TEMPORARY FILES
+# =============================================================================
+*.log
+logs/
+tmp/
+temp/
+.tmp/
+
+
+# =============================================================================
+#  DOCTOR VOICE ENROLLMENT DATA
+#  (patient / doctor biometric data must never be committed)
+# =============================================================================
+**/doctor_enrollment.pcm
+**/voice_fingerprint*
+**/enrollment_audio*
+
+
+# =============================================================================
+#  FHIR / PRESCRIPTION EXPORTS
+#  (contains patient PII — never commit)
+# =============================================================================
+**/fhir_export*/
+**/prescription_export*/
+*.fhir.json
+
+
+# =============================================================================
+#  MISCELLANEOUS
+# =============================================================================
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.orig

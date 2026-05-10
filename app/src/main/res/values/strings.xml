@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ambient Prescription</string>
+
+    <!-- Voice Enrollment -->
+    <string name="enrollment_instructions">Tap the button and speak naturally for 10 seconds.
+\nSay anything — a typical greeting or patient history opener works great.
+\nExample: \"Good morning. Tell me what brings you in today. How long have you had these symptoms?\"</string>
+    <string name="enrollment_recording">Recording your voice… please keep speaking naturally.</string>
+    <string name="enrollment_success">Voice profile saved successfully.</string>
+    <string name="enrollment_error">Enrollment failed. Please try again in a quiet environment.</string>
+
+    <!-- Conversation -->
+    <string name="panel1_header">Original Transcript</string>
+    <string name="panel2_header">Medical English</string>
+    <string name="panel3_header">Prescription</string>
+    <string name="label_doctor">Doctor</string>
+    <string name="label_patient">Patient</string>
+    <string name="btn_stop">Stop Recording</string>
+    <string name="btn_extract">Extract Rx</string>
+    <string name="btn_fhir">Export FHIR</string>
+    <string name="btn_pdf">Export PDF</string>
+    <string name="panel3_empty_hint">Tap \'Extract Rx\' after stopping the recording to generate a structured prescription.</string>
+
+    <!-- Errors -->
+    <string name="error_mic_permission">Microphone permission is required to record consultations.</string>
+    <string name="error_transcription">Transcription temporarily unavailable. Check network connection.</string>
+    <string name="error_extraction">Could not extract prescription. Please review the transcript manually.</string>
+</resources>

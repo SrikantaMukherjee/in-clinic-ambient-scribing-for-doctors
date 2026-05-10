@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#4CAF50</color>
+    <color name="panelHeaderBg">#E3F2FD</color>
+    <color name="doctorBubbleBg">#E3F2FD</color>
+    <color name="patient1BubbleBg">#F3E5F5</color>
+    <color name="patient2BubbleBg">#E8F5E9</color>
+    <color name="patient3BubbleBg">#FFF3E0</color>
+    <color name="errorRed">#D32F2F</color>
+    <color name="successGreen">#2E7D32</color>
+    <color name="prescriptionCardBg">#F1F8E9</color>
+</resources>
